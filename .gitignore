@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.old
+*.ps1~
+*.zip
+.vscode/
+.idea/
